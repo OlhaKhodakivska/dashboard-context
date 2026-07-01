@@ -1,0 +1,23 @@
+.field {
+  display: grid;
+  gap: 0.45rem;
+  text-align: left;
+}
+
+.field span {
+  color: #4b5563;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.input {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: inherit;
+  padding: 0.7rem 0.8rem;
+}
+
+.input:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgba(37, 99, 235, 0.15);
+}

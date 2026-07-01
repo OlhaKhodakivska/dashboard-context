@@ -1,0 +1,10 @@
+.panel {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 4px;
+  background-color: #fafafa;
+  color: #000;
+}
+.row {
+  margin-bottom: 15px;
+}
